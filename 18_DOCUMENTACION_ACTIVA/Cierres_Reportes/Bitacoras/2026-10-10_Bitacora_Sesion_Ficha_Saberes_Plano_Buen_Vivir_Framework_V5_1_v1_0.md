@@ -1,8 +1,8 @@
 # Bitácora de sesión · Boticario Digital 101
-**Sesión:** 2026-10-09, 20:59, a 2026-10-10, ~01:30 (hora de Puerto Rico)
+**Sesión:** 2026-10-09, 20:59, a 2026-10-10, ~03:10 (hora de Puerto Rico)
 **Participantes:** Ricardo Juan Morales De Jesús (autor, decide) · Claude (asistente IA: propone, verifica y redacta)
 **Lentes activas:** PH, IT y AT (D-A17) · **Nivel:** N3 (D-A18) · **Modo Framework:** INTEGRATE
-**Rama:** `prototipo/framework-v5.1.0` (11 commits sobre `adbb520`; solo local, sin push) · **`main`:** intacto
+**Rama:** `prototipo/framework-v5.1.0` (15 commits sobre `adbb520`) · **`main`:** integrado y publicado (D-A32)
 
 ---
 
@@ -26,6 +26,7 @@ Hubo un giro central. Ricardo pidió profundizar la ficha **antes** del anamú y
 | **Documentación humana** | Se escribieron la plantilla de uso, el primer y el **documento fundacional**, que es hoy canon vigente. | D-A27 a D-A29 |
 | **FICHA-3** · anamú | Se llenó la primera ficha real y se emitió un informe de validación: 5 de 5 criterios cumplidos y 6 aprendizajes candidatos. | — |
 | **Cierre** | Kit de cierre **guardado en el repositorio** y activable por referencia desde el prompt de activación. Sin ZIP: Ricardo declara superado el §4 del protocolo V4.1.1 (D-A30). | D-A30 |
+| **Integración** | Ricardo notó que GitHub no mostraba nada: la rama nunca se había subido. Se revisó la excepción D-A16 (se mantiene), se etiquetó el MVP, se fusionó en `main` sin tocar la app y Ricardo subió todo desde VS Code. Pages publicó la versión nueva con `index.html` y `plantas.json` idénticos. | D-A31, D-A32 |
 
 ## 3. Hallazgos principales
 1. **El material de Ricardo ya convergía.** La Ficha de Ingrediente v3 sola cubre 24 de 35 dimensiones. La ficha nueva **ensambla**, no inventa.
@@ -44,6 +45,10 @@ Se registran por transparencia, y porque Ricardo prefiere entender por qué ocur
 | Bloqueos de git (`.lock`) en la carpeta del repo | La carpeta no permitía borrar, y git necesita borrar sus temporales | Se pidió el permiso de borrado y se limpió; se verificó con `git fsck` |
 | Tablas Markdown mal formadas en 10 documentos | Faltaba una línea en blanco antes de la tabla; se detectó al generar los PDF | Commit `c2ae7ee`: solo líneas en blanco, ningún cambio de contenido |
 | Confundir "35 dimensiones" con "35 campos" en la comunicación | Se habló de la matriz de auditoría sin explicar la diferencia | Se aclaró en el primer y en el fundacional: son 17 módulos y 4 ejes |
+| Generar un ZIP de entrega del kit de cierre | Se siguió el §4 del protocolo V4.1.1 sin verificar que la práctica de Ricardo ya lo había superado | D-A30: el kit vive en el repo y se activa por referencia |
+| Dar el cierre por terminado sin dejar claro que nada estaba en GitHub | El push figuraba como acción manual, pero no se dijo que sin push no hay cambios visibles | Se comprobó con `git ls-remote`; Ricardo subió todo. El estado de GitHub se verifica al cerrar |
+| Describir `README_English.md` como la versión en inglés del Boticario | Se dedujo por el nombre; es el README en inglés que trae el Framework | Corregido en el README antes de integrar |
+| El puente de archivos entregó una copia vieja del README | Reutilizó un archivo con el mismo nombre | Ahora se compara la huella SHA-256 después de cada copia |
 
 ## 5. Posible emergencia caleidoscópica (para que Ricardo la reconozca o la descarte, D-A17)
 **Candidata:** la **activación proporcional con campos durmientes** ("semilla en latencia"). Surgió del contraste entre tres lentes:
@@ -57,8 +62,8 @@ Ninguna lente sola la contenía. Estado propuesto: **Candidato**. Requiere el re
 - Autorizar la activación del anamú (D-A25).
 - Decidir los aprendizajes A1 a A6.
 - ¿Ficha v1.0, o un segundo caso alimentario?
-- Revisión de la excepción D-A16, **vencida**.
 - Formato definitivo del identificador de especie.
+- Reconocer o descartar el candidato caleidoscópico (§5).
+- Protocolo de Cierre V5 (T-004).
 - R-01: falta la política general en G7.
-- Push de la rama, que hace Ricardo desde VS Code.
-- Limpiar la carpeta `_staging` (112 MB).
+- De D-A01: la copia del MVP en `99_ARCHIVO_HISTORICO/MVP_2026_05/` y la ruta pública `/legado/`.

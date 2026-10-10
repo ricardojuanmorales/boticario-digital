@@ -61,6 +61,7 @@ Ya tenemos **la ficha oficial aprobada** (Ficha de Saberes v0.3), **probada con 
 - **`main`** contiene ahora el Framework, la Ficha de Saberes y la app, con los archivos del MVP en su lugar (D-A32). GitHub Pages sigue publicando el Boticario.
 - **El MVP original** queda congelado en la etiqueta `v0.9.0-mvp-historico`.
 - **Se trabaja en rama** (`prototipo/framework-v5.1.0`); integrar a `main` requiere tu autorización.
+- **Subir a GitHub lo haces tú** desde la terminal de VS Code: la IA no tiene acceso de escritura al repositorio.
 
 ## Cómo retomar
 1. Abre la sesión con el **prompt de activación**: `00_CONTROL_MAESTRO/Prompts_Activacion/2026-10-10_Prompt_Activacion_Boticario_Digital_101_v1_0.md`.
@@ -74,9 +75,8 @@ Ya tenemos **la ficha oficial aprobada** (Ficha de Saberes v0.3), **probada con 
 
 ## Pendientes sin urgencia
 1. El formato del identificador común de cada especie.
-2. Borrar la carpeta de pruebas `boticario-digital-101/_staging` (112 MB) cuando quieras.
-3. R-01, menores y contenido de salud, sigue abierto. Se cierra en G7, antes de programar la capa pedagógica.
-4. De D-A01 quedan la copia del MVP en `99_ARCHIVO_HISTORICO/MVP_2026_05/` y la ruta pública `/legado/`.
+2. R-01, menores y contenido de salud, sigue abierto. Se cierra en G7, antes de programar la capa pedagógica.
+3. De D-A01 quedan la copia del MVP en `99_ARCHIVO_HISTORICO/MVP_2026_05/` y la ruta pública `/legado/`.
 
 ## Lo que sigue
 Con tus decisiones sobre A1–A6 sale la **plantilla v0.4 o la v1.0**. Después viene el **esquema de datos (JSON Schema)**, que es el contrato que validará cada ficha. Luego se llenan las demás plantas, empezando por las 8 de riesgo alto.

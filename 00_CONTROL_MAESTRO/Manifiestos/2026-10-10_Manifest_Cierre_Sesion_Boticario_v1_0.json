@@ -1,7 +1,7 @@
 {
   "manifest": "cierre_sesion",
   "proyecto": "Boticario Digital 101",
-  "sesion": "2026-10-09T20:59-04:00/2026-10-10T01:35-04:00",
+  "sesion": "2026-10-09T20:59-04:00/2026-10-10T03:10-04:00",
   "rama": "prototipo/framework-v5.1.0",
   "base": "adbb520",
   "framework": {
@@ -35,20 +35,20 @@
     {
       "ruta": "00_CONTROL_MAESTRO/Manifiestos/2026-10-10_Paquete_Proyecto_Framework_Boticario_Digital_101_v1_1.json",
       "tipo": "paquete_portable",
-      "bytes": 23532,
-      "sha256": "390ae66d1b52fdff64ba698fa0c88a9b4339b2b57fcf3590a956661f768b4c3f"
+      "bytes": 25160,
+      "sha256": "0441e6452431cb925c149803c139d8b5580dd71b9d62e9de98b14af21bd248d4"
     },
     {
       "ruta": "00_CONTROL_MAESTRO/Manifiestos/2026-10-10_Paquete_Proyecto_Framework_Boticario_Digital_101_v1_1.zip",
       "tipo": "paquete_portable",
-      "bytes": 13692,
-      "sha256": "7c2f0b8a5a77df5da79089c4070b926dceb44ccfceba83c0377f0aa76fd5ceb5"
+      "bytes": 14270,
+      "sha256": "323ab258c54212216e20137f54dd9f5ca7c9f3be6516898f1cbf1ead667df75e"
     },
     {
       "ruta": "00_CONTROL_MAESTRO/Prompts_Activacion/2026-10-10_Prompt_Activacion_Boticario_Digital_101_v1_0.md",
       "tipo": "prompt_activacion",
-      "bytes": 2781,
-      "sha256": "a81bfd9ba3c9bbf31e843858d8dab2a93012f06f3dbf6180ab9853a1a8e9f873"
+      "bytes": 2970,
+      "sha256": "eedd1d27a4049cf0d9856d9b6a9e9e1eaa8f3c6e0ef4ccdc852bd86139c5c384"
     },
     {
       "ruta": "00_CONTROL_MAESTRO/Spec_Driven_Development/2026-10-10_Auditoria_Triangulacion_y_Spec_Ficha_Saberes_FICHA_2_v0_1.md",
@@ -113,20 +113,20 @@
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Changelog/2026-10-10_Changelog_Boticario_Prototipo_Framework_Ficha_Saberes_v1_0.md",
       "tipo": "changelog",
-      "bytes": 2987,
-      "sha256": "4624e1a015c492c82503dd791b02f117023fd692da04f499d18388db8a0ebd4f"
+      "bytes": 3255,
+      "sha256": "e0e9bab1d0c4350b678da5024fd6ed7d67e3861d9cba2d1425370866e036355c"
     },
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Bitacoras/2026-10-10_Bitacora_Sesion_Ficha_Saberes_Plano_Buen_Vivir_Framework_V5_1_v1_0.md",
       "tipo": "bitacora",
-      "bytes": 6053,
-      "sha256": "4b424987ca5872bd42f5929c1056118303227701ccdbdcab25015afb04bb0e24"
+      "bytes": 7275,
+      "sha256": "475e7b434c8b308b360cb9ae6d45b7ff46796755c117b4e0a628d3c81fee5daf"
     },
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Cierres_Sesion/2026-10-10_Cierre_Sesion_Boticario_v1_0.md",
       "tipo": "cierre",
-      "bytes": 6803,
-      "sha256": "d79bccab81f9b919f25fc4c613f071c033cf519ba4cf773e0f16d603c859898a"
+      "bytes": 7112,
+      "sha256": "09a33f4d066b6509a8f18863673b792784a4f93e1039cfcbcd192fbd07af6611"
     },
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Compendios/2026-10-10_Compendio_Sesion_Ficha_Saberes_Boticario_v1_0.md",
@@ -137,8 +137,8 @@
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Primers_Continuidad/2026-10-10_Primer_Continuidad_Donde_Estamos_Boticario_v1_0.md",
       "tipo": "primer",
-      "bytes": 6977,
-      "sha256": "9a2fc577d5b73f8703dde8b5f76ebca7eef7f156cf02c09d033af73d714fbef9"
+      "bytes": 7002,
+      "sha256": "f9e5716835280a0e427028fe2218e2e96c3cf2154be46097f5fd43dcb153700c"
     },
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Prompts_Activacion/2026-10-09_Hoja_Activacion_INTEGRATE_Boticario_borrador_v0_1.md",
@@ -155,8 +155,8 @@
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/Registro_Decisiones/2026-10-09_Registro_Maestro_Decisiones_Boticario_Digital_101_v1_0.md",
       "tipo": "registro_decisiones",
-      "bytes": 22040,
-      "sha256": "57a55d403b661e2b21f7f0f723475f629cc7f50fab1cd61a8f66bee8dac5cb39"
+      "bytes": 22253,
+      "sha256": "620fef57964e941ed0523dc213e2f73726323302af1f3d334852a3b2012946a8"
     },
     {
       "ruta": "18_DOCUMENTACION_ACTIVA/WIKI_SYNC/2026-10-10_WIKI_SYNC_Ficha_Saberes_v1_0.md",
@@ -183,5 +183,10 @@
     "etiqueta_mvp": "v0.9.0-mvp-historico",
     "base": "adbb520",
     "modo": "merge --no-ff en main; archivos del MVP sin cambios"
+  },
+  "publicacion": {
+    "main": "86fcfaf",
+    "pages": "verificado 2026-10-10: index.html y plantas.json idénticos al MVP",
+    "push": "Ricardo, desde VS Code"
   }
 }
