@@ -1,0 +1,8 @@
+# Diseño CI Boticario v0.1
+2026-12-02 · Ruta C aprobada por la dirección humana · D-A07/D-A30/D-A32/D-A33 · G9 abierto.
+Base: d165c13d407d45c905cbed5dfb73f287e7017820. Tres jobs independientes: Framework (Node 22/24, npm 11.19.0, npm ci --ignore-scripts, verify), MVP (estructura y sintaxis), continuidad (26 SHA-256 históricos, preservación del manifest, CRC ZIP).
+El test adicional usa los dos expedientes reales, stageImport y stagePortableZipImport, compara proyectos completos y prueba roundtrip JSON/ZIP. No persiste datos ni simula una importación de interfaz.
+Solo push de prototipo/framework-v5.1.0; guardas de ref, token contents: read, checkout sin credenciales persistentes, sin deploy, merge ni cambios a main. Acciones oficiales etiquetadas v4 (no fijadas por SHA; deuda de hardening). El runner y versiones menores de Node son móviles. Los conteos del MVP son línea base, no schema canónico; cualquier evolución requiere revisar las aserciones. Drift actual del kit se informa, no bloquea por defecto, excepto el manifiesto histórico. Riesgos de XSS, referencias, audiencia y accesibilidad siguen abiertos. No se declara aprobación de G7/G8/G9.
+Reproducción desde raíz: python3 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/verify_boticario.py mvp; python3 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/verify_boticario.py continuity. Desde apps/framework-v5: npm ci --ignore-scripts; npm run verify.
+La aprobación Ruta C se registra aquí como autorización operacional, sin asignar nuevo número D-A ni cambiar canon. Los workflows heredados siguen inactivos. Primera ejecución pendiente de observación; no atribuir PASS a pruebas no ejecutadas.
+Rollback por commit revertido en rama de trabajo, sin force-push ni cambios a main.
