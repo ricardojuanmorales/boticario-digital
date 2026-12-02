@@ -1,0 +1,14 @@
+# Bitácora situada de transferencia interagencial D-A33 · v0.1
+
+Fecha: 2026-12-02 · Boticario Digital 101 · Framework V5.1.0 · INTEGRATE N3 · PH/IT/AT.
+
+Estado: candidatos, no transferidos ni canonizados. Referencia: arquitectura de distribución V5.1 y bitácora triádica 2026-05-31 v0.2. La transferencia entre asistentes no equivale a transferencia PH/IT/AT ni al retorno gobernado al maestro; son relaciones distintas.
+
+| ID local | Candidato | Evidencia | Contraste requerido |
+|---|---|---|---|
+| D-A33-C1 | Continuidad mediada por repositorio, no memoria privada | Recuperación Claude→ChatGPT y registro D-A33 | Retorno independiente, comparar omisiones y decisiones |
+| D-A33-C2 | Manifiesto como contrato de integridad | 26/26 SHA-256, 267430 bytes, reproducción Python CI | Probar con otro agente y manifiesto alterado en entorno aislado |
+| D-A33-C3 | Portabilidad documental distinta de operacional | DNS bloqueó ejecución local; CI 4/4 en dos runs | Repetir en otro entorno, evaluar dependencias y navegador |
+| D-A33-C4 | CI como verificador independiente | Node 22/24, roundtrip de dos expedientes reales | Verificar límites y seguridad; no convertir PASS en cierre de gates |
+
+IDs locales propuestos para evitar colisión con T-002/T-004; no son decisiones D-A nuevas ni IDs maestros. PH aporta controles/artefactos, IT criterios y evidencia, AT mediación inteligible para docentes; falta evaluar recepción humana y accesibilidad. Seguridad longitudinal: R-01, XSS, licencias, dependencias y privacidad declarados abiertos. Próxima acción: contraste por receptor Claude, comparar identidad, canon, decisiones D-A01–33, gates, backlog, hashes y pruebas; registrar pérdidas, correcciones y autorización humana antes de transferir candidatos al maestro. No editar bitácora triádica histórica ni el maestro.
