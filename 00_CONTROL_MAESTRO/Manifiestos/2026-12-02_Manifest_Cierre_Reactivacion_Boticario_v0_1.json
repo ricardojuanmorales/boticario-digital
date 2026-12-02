@@ -1,0 +1,130 @@
+{
+  "manifest": "v0.1",
+  "proyecto": "Boticario Digital 101",
+  "fecha": "2026-12-02",
+  "rama": "prototipo/framework-v5.1.0",
+  "base_cierre": "48a31ffd8222353f1994b6dff68c17eb1ce3e83c",
+  "commit_productos": "1f9bf0a8199c1ae5ce9a7827404157d88d4af94a",
+  "framework": "5.1.0",
+  "decisiones": [
+    "D-A30",
+    "D-A32",
+    "D-A33"
+  ],
+  "productos": [
+    {
+      "ruta": ".github/workflows/boticario-verify.yml",
+      "bytes": 1504,
+      "sha256": "de18e406952a67000a8eb0b5503e823b23ad64e8437935150f78eb9dcc419d9c",
+      "git_blob": "4d3ce822294bed1ba1df664bc8e589d519dda360"
+    },
+    {
+      "ruta": "00_CONTROL_MAESTRO/Prompts_Activacion/2026-12-02_Prompt_Activacion_Boticario_Digital_101_v1_1.md",
+      "bytes": 1900,
+      "sha256": "977a01cf32b0e9b3637a7a33397ce9a51286357ceb2064b80e2341d25f72c4db",
+      "git_blob": "7a193c3ef85d4e51c35f5600d1efd89c2a645729"
+    },
+    {
+      "ruta": "10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/2026-12-02_Diseno_CI_Boticario_v0_1.md",
+      "bytes": 1750,
+      "sha256": "7b5bdc30fcf3e6c012aa6f69195aa63d805f5ecee3929ab7866db4dc3f9563c5",
+      "git_blob": "c88779bf06e2458a9730d7d5b6f53b0901ba1c83"
+    },
+    {
+      "ruta": "10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/verify_boticario.py",
+      "bytes": 3267,
+      "sha256": "70b1a214f0888ded2abdc520f2bf60ce37c32db17f00f0809c92c3203860ef47",
+      "git_blob": "afb40f8df9ea49b8c7f92b4514a08ee43e6066ce"
+    },
+    {
+      "ruta": "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/2026-12-01_Informe_Auditoria_Tecnica_Reproducibilidad_Operacional_v0_1.md",
+      "bytes": 4090,
+      "sha256": "767bd7967ef4db2ea2268a43e243cb3370d40ec32b5e31fa356cb12e3bf2f268",
+      "git_blob": "c2a6cd7f92a70a1bf37de6dc0a51b98a02054577"
+    },
+    {
+      "ruta": "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/2026-12-01_Informe_Verificacion_SHA256_Continuidad_Interagencial_v0_1.md",
+      "bytes": 8049,
+      "sha256": "0f89be094831923b3bec5426ce8ea6215d21ac912775214ce5943795509c79bf",
+      "git_blob": "cfe19bbbcb7f492a014efe8ade13de583d640d1b"
+    },
+    {
+      "ruta": "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/2026-12-02_Informe_Primera_Ejecucion_CI_Boticario_v0_1.md",
+      "bytes": 2174,
+      "sha256": "b388db2be47dd5fc3a65db7b37abda9b1d2340d1507b1355d54dcddfe86e03ee",
+      "git_blob": "dabcf13c8edfc6a095ce1da619c3daef6e0920f2"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Changelog/2026-12-02_Changelog_Reactivacion_Boticario_v0_1.md",
+      "bytes": 1291,
+      "sha256": "58cfb9b1c678eadc4086d17174dc8a1fd54e1a9e2b7d9284a86cedb33c4391b2",
+      "git_blob": "e2614de70bdceb2f1fdb86adf037ee67ddb0091f"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Bitacoras/2026-12-02_Bitacora_Reactivacion_Continuidad_Interagencial_v0_1.md",
+      "bytes": 3133,
+      "sha256": "c5db17a81ed851017d2bbb8524fdd782250bcf659047c2624e3e978478f18be4",
+      "git_blob": "fea0c9b42f955e3f582057e5ee171b5b8a9f2e66"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Bitacoras/2026-12-02_Bitacora_Transferencia_Interagencial_D_A33_v0_1.md",
+      "bytes": 1845,
+      "sha256": "72d8cba71232565cdbece9e36bb36a1b8507ba1cd762cadc4cd7ef45549b2f23",
+      "git_blob": "c786b6212a11bf91d28c4d994936847cbde70b0e"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Cierres_Sesion/2026-12-02_Cierre_Fase_0_Reactivacion_Boticario_v0_1.md",
+      "bytes": 5431,
+      "sha256": "19f485cedfb39f1bb479408d1f838e72338de8e076c2a5a702f9d61e9111b326",
+      "git_blob": "e919429ebd5466f7bb7b37f53c46ba153a97fde7"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Compendios/2026-12-02_Compendio_Reactivacion_Fase_0_v0_1.md",
+      "bytes": 3027,
+      "sha256": "30036e87ea2ed975806a194a2487aecdac0054e9bdecc9734ad78b3ebe9bd263",
+      "git_blob": "e17b986b1a1d8c682d1cae287970318158803aa3"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Reportes_Evaluacion/2026-12-01_Auditoria_Reactivacion_Continuidad_Interagencial_v0_1.md",
+      "bytes": 3245,
+      "sha256": "7cbfd94f1bea0545192b47af106c8cf6eb5b8801ad3c6baf364907fc8f811ea7",
+      "git_blob": "f58fd002494bc1fa995ea747d8200ffba42523e1"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Primers_Continuidad/2026-12-02_Primer_Continuidad_Post_Reactivacion_Boticario_v1_1.md",
+      "bytes": 3831,
+      "sha256": "797f89f8ef3462511c000a2a2ec4694146c882260ce2ec41f2965efb01a59754",
+      "git_blob": "a4faf11af6dcd7c52f781467d5a0ba08f776c697"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Prompts_de_Sesion/2026-12-02_Prompt_Sesion_FICHA_4_Post_Reactivacion_v1_1.md",
+      "bytes": 1221,
+      "sha256": "375b1d941a8371dc3a93e05eefa4b99239e50e46dcdbbe054f9be279aa3c541c",
+      "git_blob": "b435f15b2002fae48f40f47ad70e5e3eefb236d3"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Registro_Decisiones/2026-12-01_Registro_Maestro_Decisiones_Boticario_Digital_101_v1_1.md",
+      "bytes": 23323,
+      "sha256": "6c22c0a3ffb8363cb3f2a368911deb56a30f735886bd49c66c3034aa4fd154f9",
+      "git_blob": "86fc289f4a9e915ad2af5a37ece1822a974b170a"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/WIKI_SYNC/2026-12-02_WIKI_SYNC_Reactivacion_Boticario_v0_1.md",
+      "bytes": 730,
+      "sha256": "eb20bbd69cc0e777eecd0adc15f3a75e7d3e00f55be5548191eea2614392e621",
+      "git_blob": "09cc532d1a1a9eb664298ab86e5a2fe9a6dca8e3"
+    },
+    {
+      "ruta": "apps/framework-v5/src/tests/boticario-portable.test.ts",
+      "bytes": 1120,
+      "sha256": "777f367c2cbbfd0334b514b818e182087605285b2d59f14422893a8be710b87d",
+      "git_blob": "dd585d6d17e7f1009d753ae90c4b8b98cc171051"
+    }
+  ],
+  "entrega": {
+    "modo": "referencia Git",
+    "zip": false,
+    "activacion": "00_CONTROL_MAESTRO/Prompts_Activacion/2026-12-02_Prompt_Activacion_Boticario_Digital_101_v1_1.md"
+  },
+  "nota": "El manifest no se incluye a sí mismo. SHA-256 calculado sobre bytes originales recuperados en Base64 del commit de productos. Verificar con git show del commit de productos o del commit de cierre. El kit histórico de octubre conserva su manifest independiente."
+}
