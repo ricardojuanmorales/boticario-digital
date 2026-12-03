@@ -1,0 +1,39 @@
+{
+  "especie": null,
+  "version_fuente": null,
+  "custodia": {
+    "ruta_relativa": null,
+    "confirmada": false,
+    "respaldo_verificado": false,
+    "custodio": null,
+    "fecha_verificacion": null
+  },
+  "pdf": {
+    "ruta": null,
+    "nombre_recibido": null,
+    "bytes": null,
+    "sha256": null,
+    "paginas": null
+  },
+  "imagenes": [
+    {
+      "ruta": null,
+      "pagina": null,
+      "xref": null,
+      "ancho": null,
+      "alto": null,
+      "bytes": null,
+      "sha256": null,
+      "origen": null,
+      "tipo": null,
+      "licencia": null,
+      "consentimiento": null,
+      "texto_alternativo": null,
+      "estado": "candidata",
+      "autorizacion_repositorio": null,
+      "autorizacion_aplicacion": null,
+      "derivados": []
+    }
+  ],
+  "nota": "Plantilla de datos, no JSON Schema. Null = pendiente; no autorización."
+}
