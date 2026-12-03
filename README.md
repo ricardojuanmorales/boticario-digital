@@ -9,14 +9,20 @@
 
 ---
 
-## 🧭 Estado del proyecto · octubre 2026
+## Aviso importante: investigación y educación, no recomendaciones de salud
+
+**El Boticario Digital 101 y los documentos de este repositorio se destinan a investigación, documentación biocultural, desarrollo y educación. No constituyen consejo médico, diagnóstico, prescripción, guía de automedicación ni recomendaciones de salud.** Los usos tradicionales no equivalen a eficacia clínica ni a seguridad demostrada. No utilizar las fichas para decidir tratamientos, dosis, ingestión o sustitución de atención profesional. Los contenidos pueden contener vacíos y afirmaciones pendientes de contraste. La consulta pública de fichas de investigación en GitHub no autoriza su incorporación a la aplicación pública ni implica una licencia de reutilización de saberes o imágenes. La protección de menores y las autorizaciones editoriales siguen pendientes.
+
+**Piloto activo de investigación:** [Anamú v0.2, copia Markdown](13_INVESTIGACION_Y_EVIDENCIA/Sintesis_Evidencia/2026-10-15_Ficha_Saberes_Petiveria_alliacea_Anamu_v0_2.md). Consulta pública en GitHub autorizada; publicación como ficha de la aplicación pendiente de decisión humana.
+
+## 🧭 Estado del proyecto · octubre 2026 (histórico; actualización de diciembre arriba)
 
 | Componente | Estado |
 |---|---|
 | 🌐 App publicada (MVP) | ✅ Funciona en GitHub Pages; sus archivos siguen en la raíz, sin cambios. |
 | 🧩 Framework Genérico V5.1 | ✅ Integrado en el repositorio (copia completa, con excepción registrada y revisada). Activado en modo INTEGRATE, nivel N3, con los lentes PH · IT · AT. |
 | 📚 Ficha de Saberes | ✅ Spec v0.3 aprobada. Documento fundacional en **canon vigente**. Plantilla de uso lista. |
-| 🌱 Primer caso: anamú (*Petiveria alliacea*) | ◐ Ficha v0.1 llena y validada (5 de 5 criterios). Activación por autorizar. |
+| 🌱 Primer caso: anamú (*Petiveria alliacea*) | ◐ Ficha v0.1 histórica; v0.2 piloto activo para investigación, consulta pública en GitHub autorizada. Publicación en app pendiente. |
 | 🚦 Camino a la v1.0 | ◐ Quedan dos gates bloqueantes: G7 (ética y seguridad para menores) y G9 (calidad técnica). |
 
 ---
