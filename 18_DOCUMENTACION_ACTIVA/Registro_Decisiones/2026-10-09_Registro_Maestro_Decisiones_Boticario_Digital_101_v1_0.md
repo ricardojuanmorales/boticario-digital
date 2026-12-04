@@ -242,6 +242,7 @@
 - `main` publica el Boticario en GitHub Pages y ahora contiene también el Framework y la Ficha de Saberes.
 - El trabajo sigue en ramas; integrar a `main` requiere autorización explícita de Ricardo.
 - Quedan pendientes de D-A01 la copia en `99_ARCHIVO_HISTORICO/MVP_2026_05/` y la ruta pública `/legado/`.
+**Verificación posterior:** Ricardo subió `main`, la rama y la etiqueta desde VS Code (2026-10-10, 02:13). GitHub Pages publicó `86fcfaf`; `index.html` y `plantas.json` publicados son idénticos a los del MVP.
 
 ---
 

@@ -29,6 +29,8 @@ LEE PRIMERO (en este orden)
 REGLAS QUE NO SE NEGOCIAN
 - main publica la app en GitHub Pages. Se trabaja en rama; integrar a main requiere
   autorización explícita de Ricardo (D-A32). Los archivos del MVP se conservan en su lugar.
+- La IA no tiene acceso de escritura a GitHub: deja los commits listos y el comando de push para Ricardo.
+  Al cerrar, verifica con git ls-remote que GitHub tiene lo que se dice publicado.
 - Todas las apps del ecosistema son local-first (D-A13).
 - Ficha de Saberes: una por especie, en 4 niveles de Max-Neef, con 5 voces de tradición,
   activación proporcional y la fuente junto a cada dato (canon, D-A27).

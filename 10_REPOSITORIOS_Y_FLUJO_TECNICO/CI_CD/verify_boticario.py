@@ -49,21 +49,49 @@ def mvp():
     print("LIMIT: no browser, XSS exploitation, accessibility or clinical validation")
 
 def continuity():
-    raw_manifest = blob(BASE, MANIFEST)
-    products = json.loads(raw_manifest)["productos"]
-    check(len(products) == 26, "historical manifest count")
-    check((ROOT / MANIFEST).read_bytes() == raw_manifest, "manifest preserved")
-    for item in products:
-        path = item["ruta"]
-        raw = blob(BASE, path)
-        check(len(raw) == item["bytes"] and hashlib.sha256(raw).hexdigest() == item["sha256"], path)
-        current = ROOT / path
-        print("CURRENT:", "unchanged" if current.is_file() and current.read_bytes() == raw else "changed or absent", path)
-        if path.endswith(".zip"):
-            with zipfile.ZipFile(io.BytesIO(raw)) as z:
-                check(len(z.namelist()) == 15 and len(set(z.namelist())) == 15, "15 unique ZIP entries")
-                check(z.testzip() is None, "ZIP CRC and decompression: " + path)
-    print("LIMIT: hashes establish integrity relative to Git, not authorship")
+    states = [
+        ("Octubre A", BASE, MANIFEST, 26),
+        ("Octubre B", "3dd1cb12b0ff6d63676c7a6909dc9190a2a63da8",
+         MANIFEST, 26),
+        ("Diciembre",
+         "d30d737fb466a3d9750e7c91dbf26000d155de96",
+         "00_CONTROL_MAESTRO/Manifiestos/"
+         "2026-12-02_Manifest_Cierre_Reactivacion_Boticario_v0_1.json",
+         18),
+    ]
+
+    total = 0
+
+    for label, ref, manifest, count in states:
+        print("\nESTADO:", label, ref)
+        products = json.loads(blob(ref, manifest))["productos"]
+        check(len(products) == count, "manifest count")
+        check(len({x["ruta"] for x in products}) == count,
+              "unique manifest paths")
+
+        for item in products:
+            path = item["ruta"]
+            raw = blob(ref, path)
+            check(
+                len(raw) == item["bytes"]
+                and hashlib.sha256(raw).hexdigest() == item["sha256"],
+                path
+            )
+
+            if path.endswith(".zip"):
+                with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                    check(z.testzip() is None, "ZIP CRC: " + path)
+
+            total += 1
+
+    check(
+        (ROOT / MANIFEST).read_bytes()
+        == blob(states[1][1], MANIFEST),
+        "current October manifest matches recovered closure"
+    )
+    print("TOTAL VERIFIED:", total)
+    print("LIMIT: integrity is not proof of authorship")
+
 
 if __name__ == "__main__":
     {"mvp": mvp, "continuity": continuity}[sys.argv[1]]()

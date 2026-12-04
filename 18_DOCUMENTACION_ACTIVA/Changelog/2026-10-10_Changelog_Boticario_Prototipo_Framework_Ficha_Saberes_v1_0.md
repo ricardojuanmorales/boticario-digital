@@ -9,6 +9,9 @@ Base: `adbb520` (MVP v0.9.0, etiqueta `v0.9.0-mvp-historico`). Integrado en `mai
 - README: estado del proyecto, Ficha de Saberes, estructura del repositorio y cómo retomar el trabajo.
 - Prompts, primer, cierre, compendio y excepción: regla de ramas y estado de la integración.
 - D-A30: el kit de cierre vive en el repositorio y se activa por referencia, sin ZIP.
+- Expediente portable v1.1 al día: 32 decisiones, 11 entradas de portafolio y 4 transferencias; validado por la app del Framework.
+### Verificado
+- Subido a GitHub por Ricardo. Pages publicó `86fcfaf`; `index.html` y `plantas.json` publicados son idénticos al MVP.
 ### Sin cambios
 - Los archivos de la app del MVP (`index.html`, `plantas.json` y demás).
 

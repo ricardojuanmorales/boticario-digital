@@ -1,6 +1,6 @@
 # Cierre de sesión · Boticario Digital 101 · 2026-10-10
 **Protocolo:** `00_CONTROL_MAESTRO/Protocolos_Cierre_Sesion/2026-05-28_Protocolo_Cierre_Sesion_Framework_Generico_V4_1_1_v0-1.md`, con el §4 "Entrega estándar" (ZIP) **superado por D-A30**: el kit se guarda en el repositorio y se activa por referencia.
-**Sesión:** 2026-10-09, 20:59, a 2026-10-10, ~01:30 (PR) · **Decisiones registradas:** D-A09 a D-A32 · **Commits:** 14 en `prototipo/framework-v5.1.0`, integrados en `main` con una fusión (D-A32)
+**Sesión:** 2026-10-09, 20:59, a 2026-10-10, ~03:10 (PR) · **Decisiones registradas:** D-A09 a D-A32 · **Commits:** 15 sobre `adbb520` en `prototipo/framework-v5.1.0`, integrados en `main` con una fusión (D-A32)
 
 ## 1. Estado al cerrar
 
@@ -12,6 +12,7 @@
 | Primer caso (anamú) | ◐ ficha v0.1 llena y validada (5 de 5 criterios); **activación por autorizar** |
 | Riesgo R-01 | ◐ avance: D-A09 y las superficies por audiencia del anamú; falta la política general en G7 |
 | Rama | subida a GitHub e **integrada en `main`** (D-A32) |
+| Publicación | ✅ verificada: GitHub muestra el README nuevo; Pages publicó `86fcfaf` con `index.html` y `plantas.json` idénticos al MVP |
 
 ## 2. Tabla obligatoria de cierre
 
@@ -72,5 +73,5 @@
 6. **Protocolo de cierre V5:** escribir la versión que formaliza D-A30 (aprendizaje candidato T-004 para el maestro).
 
 ## 5. Acciones manuales de Ricardo (fuera del alcance de la IA)
-- **Limpiar** `~/boticario-digital-101/_staging` (112 MB de pruebas).
+- **Subir a GitHub:** la IA no tiene acceso de escritura al repositorio. Deja los commits listos y Ricardo los sube desde la terminal de VS Code. Para que la IA pueda subir, hay que instalar la app de Claude en GitHub.
 - **Configurar git en tu Mac**, si lo quieres: los commits se firmaron con tu nombre y correo de la UPR solo en cada commit, sin cambiar tu configuración.

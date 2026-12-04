@@ -1,7 +1,7 @@
 {
   "packageType": "framework_project",
   "packageVersion": "0.1.0",
-  "exportedAt": "2026-10-10T05:30:00.000Z",
+  "exportedAt": "2026-10-10T07:00:00.000Z",
   "project": {
     "schemaVersion": "0.1.0",
     "id": "boticario-digital-101",
@@ -10,7 +10,7 @@
     "status": "active",
     "frameworkVersion": "5.1.0",
     "createdAt": "2026-10-09T23:30:00.000Z",
-    "updatedAt": "2026-10-10T05:30:00.000Z",
+    "updatedAt": "2026-10-10T07:00:00.000Z",
     "state": {
       "problem": "En Puerto Rico, quienes consultan plantas medicinales, incluidas personas menores de edad, encuentran información dispersa y sin fuentes trazables. Esa información no distingue entre uso tradicional, evidencia experimental y evidencia clínica. El MVP del Boticario reproduce parte de ese problema: da dosis numéricas sin respaldo clínico, cita fuentes comerciales y atribuye saberes culturales sin documentarlos.",
       "context": "Parte del inventario académico CIFI 4996 (UPR, 2022), con 101 plantas medicinales de Puerto Rico. El MVP está publicado en GitHub Pages y en uso: debe seguir accesible. Está vinculado al curso ESGE 4995. La audiencia incluye K-12 y colaboradores externos, y la comunidad de práctica es puertorriqueña. Es una isla del ecosistema del buen vivir, junto a Recetario, Yocahú, Wellbe, Índice y Tablero. Referencia de calidad: AI StoryLab 1 v1.0.0.",
@@ -50,9 +50,9 @@
         "Gate constitucional de preimplementación (modelo AI StoryLab 1)",
         "Gate de publicación con autorización humana separada"
       ],
-      "nextStep": "Decidir: autorizar la activación del anamú (D-A25), los aprendizajes A1–A6 de FICHA-3, declarar la ficha v1.0 o probar un caso alimentario (jengibre), y revisar la excepción D-A16. Después, el JSON Schema de la ficha.",
+      "nextStep": "Decidir: autorizar la activación del anamú (D-A25), los aprendizajes A1–A6 de FICHA-3, declarar la ficha v1.0 o probar un caso alimentario (jengibre), el candidato caleidoscópico, el identificador de especie y el Protocolo de Cierre V5 (T-004). Después, el JSON Schema de la ficha.",
       "source": {
-        "description": "MVP v0.9.0 de una sola página (index.html con plantas.json), publicado y en uso. Debe preservarse accesible y luego archivarse como MVP histórico disponible (D-A01, D-A03). Registro de decisiones D-A01 a D-A15 en el Proyecto boticario-digital-101.",
+        "description": "MVP v0.9.0 de una sola página (index.html con plantas.json), publicado y en uso. Debe preservarse accesible y queda congelado en la etiqueta v0.9.0-mvp-historico (D-A01, D-A03, D-A32). Registro de decisiones D-A01 a D-A32 en 18_DOCUMENTACION_ACTIVA/Registro_Decisiones/.",
         "repositoryUrl": "https://github.com/ricardojuanmorales/boticario-digital",
         "existingArtifacts": [
           "index.html",
@@ -135,6 +135,13 @@
         "createdAt": "2026-10-10T01:30:00.000Z",
         "title": "Cierre de sesión 2026-10-09/10",
         "summary": "Kit de cierre guardado en el repositorio y activable por referencia desde el prompt de activación (D-A30); manifest con huellas SHA-256. 18_DOCUMENTACION_ACTIVA/Cierres_Reportes/."
+      },
+      {
+        "id": "P-011",
+        "type": "milestone",
+        "createdAt": "2026-10-10T06:13:00.000Z",
+        "title": "Integración en main y publicación",
+        "summary": "La rama se fusionó en main (D-A32) y se subió a GitHub. GitHub Pages publicó 86fcfaf; index.html y plantas.json publicados son idénticos al MVP. El MVP original queda en la etiqueta v0.9.0-mvp-historico."
       }
     ],
     "decisions": [
@@ -407,6 +414,24 @@
         "authority": "human",
         "reversible": "yes",
         "createdAt": "2026-10-10T12:00:00.000Z"
+      },
+      {
+        "id": "D-A31",
+        "question": "¿Se mantiene la copia completa del Framework (revisión de la excepción D-A16)?",
+        "decision": "Sí. Se mantiene la copia completa; la revisión queda cerrada antes de fusionar a main.",
+        "reason": "El lenguaje común se usó; la confusión fue menor y corregida; no hay divergencia con el maestro (ningún archivo del release editado).",
+        "authority": "human",
+        "reversible": "yes",
+        "createdAt": "2026-10-10T12:00:00.000Z"
+      },
+      {
+        "id": "D-A32",
+        "question": "¿Se integra la rama del prototipo en main?",
+        "decision": "Sí, ahora, conservando los archivos del MVP en su lugar; etiqueta v0.9.0-mvp-historico sobre adbb520; fusión --no-ff. Integrar a main requiere autorización explícita de Ricardo.",
+        "reason": "Hacer visible el trabajo en GitHub sin romper la app publicada. Verificado: index.html y plantas.json publicados idénticos.",
+        "authority": "human",
+        "reversible": "partial",
+        "createdAt": "2026-10-10T12:00:00.000Z"
       }
     ],
     "transfers": [
@@ -419,7 +444,7 @@
         "limits": [
           "No sobrescribe archivos del MVP",
           "Workflows del Framework inactivos",
-          "Prototipo: no fusionado a main",
+          "Integrado en main el 2026-10-10 (D-A32), con los archivos del MVP en su lugar",
           "Copia completa bajo excepción registrada (D-A16)"
         ],
         "state": "completed"
