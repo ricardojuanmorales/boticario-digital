@@ -3,7 +3,7 @@
 **Proyecto:** Boticario Digital 101 — ruta v1.0.0 bajo SDD
 **Marco rector:** Framework Genérico **V5.1.0** (D-A14). El registro nació bajo V4.1.0; D-A05 y D-A06 se releyeron con V5.1 (D-A17, D-A18).
 **Arquetipo de referencia:** AI StoryLab 1 v1.0.0
-**Estado:** activo · sucesor v1.1 del registro 2026-10-09 v1.0 (preservado).
+**Estado:** activo · v1.5 (2026-12-04), sucesor de v1.4; versiones anteriores preservadas.
 **Nota de formato:** D-A06 queda reemplazada por D-A17 y D-A12 por D-A28. Las decisiones D-A01 a D-A32 se registraron en formato provisional. Se reescribirán en el formato canónico de §16.2 del Framework (once campos) al abrir el Bloque 4.
 
 ---
