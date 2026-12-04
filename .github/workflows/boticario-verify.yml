@@ -51,3 +51,5 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - run: python3 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/verify_boticario.py continuity
+
+      - run: python3 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/test_sal_b.py

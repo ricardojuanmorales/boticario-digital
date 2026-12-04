@@ -1,0 +1,7 @@
+# Adenda situada al cierre de sesión · doble canal
+2026-12-04 · D-A37 aprobada. Complementa protocolo histórico V4.1.1, D-A30 y D-A36; T-004 maestro sigue pendiente.
+1. Antes del cierre verificar rama, commit, estado local/remoto y autorizaciones; inventariar productos PH/IT/AT, decisiones, bitácora, compendio, cierre, changelog, primer, prompts, manifiesto, WIKI_SYNC según proporcionalidad.
+2. Canal Git: documentación/código/metadatos autorizados, fuente canónica por referencia commit/ruta/hash. No ZIP general de entrega D-A30. No main ni despliegue sin autorización. CI y evidencia por commit.
+3. Canal SAL-B: solo materiales locales nuevos o versionados, ZIP incremental numerado, manifiesto de rutas, bytes y SHA-256; comunicar hash ZIP separado, instrucciones y estado. Si no hay nuevos originales, declarar «sin paquete». No reenviar todos los originales.
+4. Usuario ejecuta sincronizador 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/2026-12-04_Protocolo_SAL_B_v1_0.md y devuelve recibo o salida; no considerar entregado = instalado. Registrar resultado de ambos canales, pendientes y conflictos; confirmar respaldo aparte. No copiar recibos privados al repo público.
+5. Cerrar con matriz de continuidad, próxima decisión, y evaluar impacto en bitácora de transferencia simétrica. Mantener referencia a evidencia histórica y límites. Si falla un canal, declarar parcial y reanudar sin sobrescribir. El commit posterior al cierre requiere nueva sincronización local.
