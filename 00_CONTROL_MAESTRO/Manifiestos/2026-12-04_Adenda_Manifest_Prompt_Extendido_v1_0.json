@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-12-04",
+  "cierre_base": "c54bb2bda3e37020f03a36b5000e8322e30c402c",
+  "funcion": "Prompt extendido complementario al canónico v1.3; preservar manifiesto histórico",
+  "canal_sal_b": "sin paquete nuevo",
+  "productos": [
+    {
+      "ruta": "00_CONTROL_MAESTRO/Prompts_Activacion/2026-12-04_Prompt_Activacion_Continuidad_Boticario_Digital_101_v1_3.md",
+      "bytes": 8054,
+      "sha256": "41c95d61ac07aef81da4fcddeb1d4daa29e352f7f0cdb3d68ea5e42ec453fb32"
+    }
+  ]
+}
