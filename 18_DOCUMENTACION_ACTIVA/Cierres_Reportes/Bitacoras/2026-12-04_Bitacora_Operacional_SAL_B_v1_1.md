@@ -1,0 +1,14 @@
+# Bitácora operacional SAL-B · v1.0
+2026-12-04 · evidencia de Terminal aportada por usuario; no inspección directa de su disco.
+- 0000: simulación sin cambios, traslado de clon completo a repositorio/, HEAD 3dd1cb1 preservado; OK.
+- 0001 BD101-0001: 11 archivos nuevos verificados (PDF, siete JPEG, README, manifest, índice); raíz ~/boticario-digital. Custodia inicial confirmada; respaldo externo no verificado.
+- Paquetes conservados en conversación y verificados CRC: Boticario_Migracion_Local_0000.zip 1656 bytes SHA-256 71b555c8c857e92f6637afb358caa5da56234a84e837426461c2f7e92ccdfb68; Boticario_Actualizacion_0001.zip 1642027 bytes SHA-256 4d398360749b2b6b70d5c3c8dbf09687cd1ee58290556bf5bcac4b421a16971f. No publicados los binarios.
+- Divergencia 1/10, respaldo local, fusión sin conflictos, verificación 70/70, MVP y 30/30 Framework, c433c14, push humano, 0/0, CI 4/4.
+- EPERM npm resuelto mediante .sincronizacion/npm-cache; dist excluido localmente mediante .git/info/exclude. Cache regenerable; no sudo, no audit fix forzado. Advertencia global-ignore-file no bloqueante.
+- D-A37 aprobada explícitamente el 4 de diciembre. Unificador nuevo no probado aún en Mac; pruebas aisladas en CI añadidas. No modifica main ni autoriza difusión de originales.
+- Continuidad: 15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/2026-12-04_Informe_Conciliacion_Historica_Boticario_v1_0.md; 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/2026-12-04_Protocolo_SAL_B_v1_0.md; 00_CONTROL_MAESTRO/Protocolos_Cierre_Sesion/2026-12-04_Adenda_Cierre_Doble_Canal_Boticario_v1_0.md. Siguiente: confirmar ejecución unificador y recepción de sábila, Ficha Maestra y prompt maestro; no avanzar A1–A6 sin contraste.
+
+
+## Adenda de aceptación operacional v1.1 · 2026-12-04
+Base operacional a9fc3c49769f5dd86b2155576281cde68f56dd9d; conciliación c433c140f959eaa6a3ea41542b5bb3e1d1faa773 (padres 5bd22e3 y 3dd1cb1). Octubre A 86fcfaf: 26/26, 267430 bytes; Octubre B 3dd1cb1: 26/26, 271862 bytes; diciembre d30d737: 18/18, 70931 bytes. Total 70 entradas, 610223 bytes, no productos únicos. CI conciliación 47343362378 y SAL-B 47344918018, cuatro jobs exitosos cada uno; último consultado directamente por API al cierre. Mac: Node 22.23.1, npm 12.0.2, 30/30 Framework, 8/8 SAL-B en 6.645 s, simulación OK y ejecución real Git sin cambios (a9fc3c4→a9fc3c4), recibo generado según Terminal. No se publica recibo privado ni se inspeccionó disco. Aceptación inicial del canal Git, no prueba real del canal ZIP v1.0. 0000 migró clon; 0001 instaló 11 archivos del anamú mediante prototipo previo. Respaldo externo y recuperación abrupta pendientes.
+La frase «unificador no probado en Mac» de la entrada histórica queda superada en el alcance Git y pruebas aisladas. ZIP real v1.0 pendiente. No nueva especie ni ZIP. Referencia 18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Cierres_Sesion/2026-12-04_Cierre_Fuerte_Continuidad_Boticario_v1_0.md.

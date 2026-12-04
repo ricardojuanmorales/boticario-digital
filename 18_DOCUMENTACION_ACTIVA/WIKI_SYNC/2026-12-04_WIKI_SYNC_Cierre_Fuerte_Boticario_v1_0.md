@@ -1,0 +1,2 @@
+# WIKI_SYNC · cierre fuerte
+2026-12-04. Actualización propuesta wiki humana, no publicada: 18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Cierres_Sesion/2026-12-04_Cierre_Fuerte_Continuidad_Boticario_v1_0.md, 18_DOCUMENTACION_ACTIVA/Primers_Continuidad/2026-12-04_Primer_Continuidad_Boticario_v1_3.md, 10_REPOSITORIOS_Y_FLUJO_TECNICO/CI_CD/2026-12-04_Protocolo_SAL_B_v1_0.md. SAL-B aceptación inicial; pendientes ZIP real, respaldo y retorno Claude. FICHA-4 continúa; no uso médico.

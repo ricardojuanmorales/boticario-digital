@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-04",
+  "base_operacional": "a9fc3c49769f5dd86b2155576281cde68f56dd9d",
+  "canal_git": "referencia al commit que contiene este manifiesto; no se incluye el propio manifiesto",
+  "canal_sal_b": "sin paquete nuevo",
+  "productos": [
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Bitacoras/2026-12-04_Bitacora_Operacional_SAL_B_v1_1.md",
+      "bytes": 2946,
+      "sha256": "a2a79ef6d1ad6ce4e184cb086e987f95382bc73f72c946b5e45dd751f7405fe6"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Bitacoras/2026-12-04_Bitacora_Transferencia_Interagencial_D_A33_v0_3.md",
+      "bytes": 3733,
+      "sha256": "579258e535c9aa60619f0b40b3350bde739f7b6dfbade8e674d74af7539d6a14"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Compendios/2026-12-04_Compendio_Conciliacion_y_Custodia_Boticario_v1_0.md",
+      "bytes": 2512,
+      "sha256": "ac4c3dc2a494316d7d19176c548f0ba7bd9c663699f869a6bf5dc85ccb6ea3d8"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Cierres_Reportes/Cierres_Sesion/2026-12-04_Cierre_Fuerte_Continuidad_Boticario_v1_0.md",
+      "bytes": 4816,
+      "sha256": "e7ce3e37d184ee05e85abb4453a75a50c53d10315f83ac657def055502e65388"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Primers_Continuidad/2026-12-04_Primer_Continuidad_Boticario_v1_3.md",
+      "bytes": 3101,
+      "sha256": "c9a1a9a1a7f8ba25cf43846aafc65d53cce2059edcd5fa72bbaa86e3f78d5325"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Prompts_de_Sesion/2026-12-04_Prompt_Sesion_FICHA_4_v1_3.md",
+      "bytes": 1311,
+      "sha256": "f0a430de8d15da73ba2196c4a4518bf4afa385fca2019dadef8f08341d794ae4"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/Changelog/2026-12-04_Changelog_Cierre_Fuerte_Boticario_v1_0.md",
+      "bytes": 347,
+      "sha256": "aec8eda0a5a33206583c0846a5d1a980032b0dbd28c1bf7ecb867d25ca1d3487"
+    },
+    {
+      "ruta": "18_DOCUMENTACION_ACTIVA/WIKI_SYNC/2026-12-04_WIKI_SYNC_Cierre_Fuerte_Boticario_v1_0.md",
+      "bytes": 482,
+      "sha256": "c5f565e23e3c121408c5f47651d131a9e24f9c352db5f63d63b06bbf08415cb1"
+    },
+    {
+      "ruta": "00_CONTROL_MAESTRO/Prompts_Activacion/2026-12-04_Prompt_Activacion_Boticario_Digital_101_v1_3.md",
+      "bytes": 4374,
+      "sha256": "2cb479fdb3f9b77c5cc48b8f09c7a14270c3934f6d04103d20bacbbf7f7a9013"
+    }
+  ]
+}
